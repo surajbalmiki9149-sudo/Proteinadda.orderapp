@@ -1,0 +1,366 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b07">
+<title>Protein Adda | Real Food Real Nutrition</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #080b07;
+  color: white;
+}
+
+.container {
+  width: 100%;
+  max-width: 480px;
+  margin: auto;
+  overflow: hidden;
+  background: #10140e;
+  min-height: 100vh;
+}
+
+header {
+  padding: 25px 15px;
+  text-align: center;
+  background: #080b07;
+  border-bottom: 1px solid #526b25;
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.logo span {
+  color: #a5d638;
+}
+
+.tagline {
+  color: #aaa;
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-top: 8px;
+}
+
+.hero {
+  padding: 45px 20px;
+  text-align: center;
+  background: linear-gradient(150deg,#111a0c,#080b07);
+}
+
+.hero h1 {
+  font-size: 36px;
+  line-height: 1.2;
+}
+
+.hero h1 span {
+  color: #a5d638;
+}
+
+.hero p {
+  color: #ccc;
+  margin: 15px 0 25px;
+  line-height: 1.6;
+}
+
+.btn {
+  display: inline-block;
+  background: #a5d638;
+  color: #10140e;
+  padding: 13px 24px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section {
+  padding: 30px 16px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 25px;
+  margin-bottom: 22px;
+}
+
+.section-title span {
+  color: #a5d638;
+}
+
+.menu-card {
+  background: #1a2016;
+  border: 1px solid #343e29;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 14px;
+}
+
+.menu-card h3 {
+  font-size: 17px;
+  margin-bottom: 8px;
+}
+
+.price {
+  color: #a5d638;
+  font-size: 21px;
+  font-weight: bold;
+  margin-bottom: 13px;
+}
+
+.order-btn {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  background: #a5d638;
+  color: #111;
+  padding: 12px;
+  border-radius: 7px;
+  font-weight: bold;
+}
+
+.combo {
+  border: 1px solid #a5d638;
+}
+
+.poster {
+  width: 100%;
+  display: block;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.people {
+  background: #0b0e09;
+}
+
+.person {
+  background: #1a2016;
+  border-radius: 12px;
+  margin-bottom: 22px;
+  overflow: hidden;
+  text-align: center;
+  border: 1px solid #38452a;
+}
+
+.person img {
+  width: 100%;
+  height: 340px;
+  object-fit: cover;
+  object-position: center 25%;
+}
+
+.person h3 {
+  font-size: 22px;
+  margin: 15px 0 5px;
+}
+
+.person p {
+  color: #a5d638;
+  padding-bottom: 18px;
+}
+
+.location {
+  text-align: center;
+  background: #151b10;
+}
+
+.location p {
+  color: #ccc;
+  line-height: 1.7;
+  margin-bottom: 18px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px 15px 85px;
+  color: #aaa;
+  font-size: 13px;
+  background: #080b07;
+}
+
+footer strong {
+  color: #a5d638;
+}
+
+.floating {
+  position: fixed;
+  bottom: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(440px, calc(100% - 30px));
+  z-index: 10;
+}
+
+.floating a {
+  display: block;
+  text-align: center;
+  background: #25d366;
+  color: white;
+  padding: 15px;
+  border-radius: 40px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 4px 20px #0009;
+}
+
+@media (min-width: 600px) {
+  body {
+    background: #050605;
+  }
+  .container {
+    border-left: 1px solid #303a24;
+    border-right: 1px solid #303a24;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+  <div class="logo">PROTEIN <span>ADDA</span></div>
+  <div class="tagline">
+    REAL FOOD • REAL NUTRITION • REAL YOU
+  </div>
+</header>
+
+<div class="hero">
+  <h1>Eat Healthy.<br><span>Live Strong.</span></h1>
+  <p>
+    Fresh, healthy and delicious food made
+    for your everyday nutrition.
+  </p>
+  <a href="#menu" class="btn">EXPLORE MENU</a>
+</div>
+
+<section id="menu">
+  <h2 class="section-title">OUR <span>MENU</span></h2>
+
+  <img src="assets/menu.jpg"
+       class="poster"
+       alt="Protein Adda Original Menu">
+
+  <div id="menuItems"></div>
+</section>
+
+<section class="people">
+  <h2 class="section-title">MEET THE <span>TEAM</span></h2>
+
+  <div class="person">
+    <img src="assets/founder.jpg" alt="Vishal Founder">
+    <h3>Vishal</h3>
+    <p>FOUNDER • Zoo Road, Guwahati</p>
+  </div>
+
+  <div class="person">
+    <img src="assets/cofounder.png" alt="Suraj Co-Founder">
+    <h3>Suraj</h3>
+    <p>CO-FOUNDER • ABC, Guwahati</p>
+  </div>
+</section>
+
+<section class="location">
+  <h2 class="section-title">FIND <span>US</span></h2>
+  <p>
+    Visit Protein Adda, Guwahati, Assam.
+    We are happy to serve you!
+  </p>
+
+  <a class="btn"
+     href="https://share.google/JVvuKyTbYLaTfPHSs"
+     target="_blank">
+     OPEN GOOGLE MAPS
+  </a>
+</section>
+
+<footer>
+  <strong>PROTEIN ADDA</strong>
+  <p>Real Food • Real Nutrition • Real You</p>
+  <p>Guwahati, Assam</p>
+  <p>© 2026 Protein Adda. All Rights Reserved.</p>
+</footer>
+
+</div>
+
+<div class="floating">
+  <a href="https://wa.me/919395542902"
+     target="_blank">
+     ORDER ON WHATSAPP
+  </a>
+</div>
+
+<script>
+const phone = "919395542902";
+
+const menu = [
+  {name:"High Protein Oats Bowl",price:99},
+  {name:"Classic Oats Bowl",price:79},
+  {name:"Muesli Bowl",price:79},
+  {name:"Healthy Sandwich",price:79},
+  {name:"Sprouts Salad",price:49},
+  {name:"Coco Milk Shake",price:59},
+  {name:"Sattu Shake (with Water)",price:39},
+  {name:"Whey Protein Shake",price:139},
+
+  {
+    name:"Healthy Sandwich and Coco Milkshake",
+    price:129,
+    combo:true
+  },
+  {
+    name:"High Protein Oats Bowl and Sattu Shake",
+    price:129,
+    combo:true
+  },
+  {
+    name:"Water Bottle",
+    price:10
+  }
+];
+
+const menuContainer = document.getElementById("menuItems");
+
+menu.forEach(item => {
+
+  const message =
+    `Hello Protein Adda! I want to order: ${item.name}. Price: ₹${item.price}. Please confirm my order.`;
+
+  const whatsapp =
+    `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+
+  const card = document.createElement("div");
+
+  card.className = "menu-card" +
+    (item.combo ? " combo" : "");
+
+  card.innerHTML = `
+    <h3>${item.name}</h3>
+    <div class="price">₹${item.price}</div>
+    <a class="order-btn"
+       href="${whatsapp}"
+       target="_blank">
+       ORDER NOW
+    </a>
+  `;
+
+  menuContainer.appendChild(card);
+
+});
+
+</script>
+
+</body>
+</html>
